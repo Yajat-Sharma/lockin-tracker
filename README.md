@@ -101,9 +101,7 @@ Once it's deployed:
 2. Tap the **Share** icon → **Add to Home Screen**.
 3. Open it from the home screen — it launches full-screen, no browser
    chrome, with its own icon, and keeps working offline.
-
 ---
-
 ## What's here
 
 - **Dashboard** — today's progress ring, a quick check-in list, the yearly
@@ -143,7 +141,6 @@ src/
 supabase/
   schema.sql      run once in the Supabase SQL editor to set up sync
 ```
-
 Habit definitions and daily entries are stored separately and the yearly
 matrix is generated dynamically from the two — nothing is duplicated or
 denormalized on disk.
